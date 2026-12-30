@@ -7,22 +7,23 @@
       "cssClass": "cat-personal",
       "services": [
         {
-          "name": "Blog",
+          "name": "Blog Archive",
           "url": "https://blog.pmh.codes",
           "icon": "file-text",
-          "desc": "Technical blog with posts on infrastructure, DevOps, and development"
+          "desc": "Wayback Machine archive of my technical blog"
         },
         {
-          "name": "Spotify",
+          "name": "Playstats",
           "url": "https://spotify.pmh.codes",
           "icon": "music",
-          "desc": "Live Spotify now-playing widget showing my current listening activity"
+          "desc": "Explore my 100 most-played albums on Spotify"
         },
         {
           "name": "Welplan",
           "url": "https://welplan.pmh.codes",
           "icon": "utensils",
-          "desc": "Daily cafeteria menu viewer for Samsung office restaurants"
+          "desc": "Samsung cafeteria menu viewer (service suspended)",
+          "hidden": true
         },
         {
           "name": "Gohome",
@@ -35,6 +36,7 @@
           "url": "https://radar.pmh.codes",
           "icon": "radar",
           "desc": "Live ADS-B aircraft radar view powered by a self-hosted antenna",
+          "hidden": true,
           "alternates": [
             {
               "url": "https://ads.pmh.codes",
@@ -80,6 +82,10 @@
           "desc": "Personal homepage and directory of pmh.codes homelab services",
           "alternates": [
             {
+              "url": "https://www.pmh.codes",
+              "type": "alias"
+            },
+            {
               "url": "https://pmh.so",
               "type": "redirect"
             }
@@ -109,13 +115,15 @@
           "name": "Link",
           "url": "https://link.pmh.codes",
           "icon": "link",
-          "desc": "Personal URL shortener and redirect service"
+          "desc": "Manage short URLs and their redirect destinations",
+          "private": true
         },
         {
-          "name": "PDF",
+          "name": "Stirling PDF",
           "url": "https://pdf.pmh.codes",
           "icon": "file-type",
-          "desc": "PDF manipulation tools — merge, split, compress, and convert"
+          "desc": "Merge, split, compress, and convert PDF files",
+          "private": true
         },
         {
           "name": "F1 Nametag Maker",
@@ -139,13 +147,13 @@
           "name": "Bro",
           "url": "https://bro.pmh.codes",
           "icon": "bot",
-          "desc": "Project activity dashboard tracking Discord requests, OpenCode responses, and job status"
+          "desc": "Project page and source code for Bro, a Discord coding assistant"
         },
         {
           "name": "Connect",
           "url": "https://connect.pmh.codes",
           "icon": "plug",
-          "desc": "Authenticated Connect service accessed through pmh.codes single sign-on",
+          "desc": "Review data collected by Connect after signing in with pmh.codes",
           "private": true
         },
         {
@@ -153,55 +161,6 @@
           "url": "https://solver.pmh.codes",
           "icon": "sparkles",
           "desc": "Private AI assistant workspace with organization-based OIDC sign-in",
-          "private": true
-        },
-        {
-          "name": "Code Server",
-          "url": "https://ide.pmh.codes",
-          "icon": "code",
-          "desc": "Browser-based VS Code remote development environment",
-          "private": true
-        },
-        {
-          "name": "Workflows",
-          "url": "https://flows.pmh.codes",
-          "icon": "chart-network",
-          "desc": "Visual workflow automation platform powered by n8n",
-          "private": true
-        },
-        {
-          "name": "OpenCode",
-          "url": "https://opencode.pmh.codes",
-          "icon": "terminal",
-          "desc": "Sign-in-protected OpenCode workspace for AI-assisted development",
-          "private": true
-        },
-        {
-          "name": "Codex LB",
-          "url": "https://codex.pmh.codes",
-          "icon": "git-branch",
-          "desc": "Codex load-balancer dashboard for account health, quotas, and request logs",
-          "private": true
-        },
-        {
-          "name": "Meta",
-          "url": "https://meta.pmh.codes",
-          "icon": "panels-top-left",
-          "desc": "Authenticated Meta workspace accessed through pmh.codes single sign-on",
-          "private": true
-        },
-        {
-          "name": "Remote",
-          "url": "https://remote.pmh.codes",
-          "icon": "monitor",
-          "desc": "Sign-in-protected remote workspace using pmh.codes single sign-on",
-          "private": true
-        },
-        {
-          "name": "Termix",
-          "url": "https://terms.pmh.codes",
-          "icon": "terminal",
-          "desc": "Self-hosted SSH and remote desktop management with OIDC sign-in",
           "private": true
         },
         {
@@ -233,16 +192,10 @@
           "desc": "Zoomable architecture overview of the pmh.codes homelab infrastructure"
         },
         {
-          "name": "Run",
-          "url": "https://run.pmh.codes",
-          "icon": "server",
-          "desc": "IaaS hosting platform for exclusive users"
-        },
-        {
-          "name": "Visualized",
+          "name": "Kube Universe",
           "url": "https://visualized.pmh.codes",
           "icon": "bar-chart-3",
-          "desc": "Realtime 3D visualization of the Kubernetes cluster topology and workloads"
+          "desc": "Interactive 2D and 3D views of Kubernetes workloads and their relationships"
         },
         {
           "name": "Heartbeat",
@@ -251,7 +204,7 @@
           "desc": "Lightweight uptime and health monitoring for API endpoints"
         },
         {
-          "name": "ArgoCD",
+          "name": "Argo CD",
           "url": "https://argo.pmh.codes",
           "icon": "git-branch",
           "desc": "GitOps-based continuous deployment controller for Kubernetes workloads"
@@ -263,7 +216,7 @@
           "desc": "Observability dashboard for cluster metrics, logs, and service health"
         },
         {
-          "name": "Goaccess",
+          "name": "GoAccess",
           "url": "https://traffic.pmh.codes",
           "icon": "bar-chart",
           "desc": "Real-time web traffic analytics and access log visualization"
@@ -283,10 +236,22 @@
           "private": true
         },
         {
+          "name": "AS218822",
+          "url": "https://as218822.net",
+          "icon": "globe",
+          "desc": "IPv6 research network with peering policy, contact details, and network status"
+        },
+        {
           "name": "AS218822 Console",
           "url": "https://bgp.pmh.codes",
           "icon": "network",
           "desc": "Public read-only console for BGP routing, traffic, reachability, and infrastructure telemetry"
+        },
+        {
+          "name": "Looking Glass",
+          "url": "https://bgp.pmh.codes/looking-glass",
+          "icon": "scan-search",
+          "desc": "Check BGP routes and run IPv6 ping and traceroute from AS218822"
         },
         {
           "name": "ftp.io.kr",
@@ -295,17 +260,19 @@
           "desc": "Public Arch Linux package mirror operated by @pmh-only"
         },
         {
-          "name": "Looking Glass",
+          "name": "Looking Glass API",
           "url": "https://lg.pmh.codes",
           "icon": "scan-search",
-          "desc": "AS218822 looking-glass endpoint; the root URL currently returns a not-found response"
+          "desc": "Query endpoint for the AS218822 looking glass",
+          "hidden": true
         },
         {
-          "name": "ArgoCD Image Updater",
+          "name": "Argo CD Image Updater",
           "url": "https://update.pmh.codes",
           "icon": "refresh-cw",
-          "desc": "Image-update service endpoint for ArgoCD deployments",
-          "private": true
+          "desc": "Webhook for container image updates in Argo CD",
+          "private": true,
+          "hidden": true
         },
         {
           "name": "DNS over HTTPS",
@@ -338,7 +305,7 @@
           "name": "Minecraft",
           "url": "https://maps.pmh.codes",
           "icon": "box",
-          "desc": "Long-running multiplayer Minecraft server with live map, active since 2020",
+          "desc": "Live BlueMap view of the multiplayer Minecraft server at play.pmh.codes",
           "alternates": [
             {
               "url": "https://mc.pmh.codes",
@@ -349,14 +316,18 @@
               "type": "alias"
             },
             {
+              "url": "https://hawal.pmh.codes",
+              "type": "alias"
+            },
+            {
               "url": "https://hawal.pmh.so",
-              "type": "alias",
+              "type": "redirect",
               "unavailable": true
             }
           ]
         },
         {
-          "name": "GuessAiWord",
+          "name": "GuessAIWord",
           "url": "https://guess.pmh.codes",
           "icon": "message-circle",
           "desc": "AI-powered word guessing game built with OpenAI (Korean language only)"
@@ -399,11 +370,13 @@
           "alternates": [
             {
               "url": "https://datapacks.mc.pmh.codes",
-              "type": "alias"
+              "type": "alias",
+              "unavailable": true
             },
             {
               "url": "https://datapacks.mc.pmh.so",
-              "type": "alias"
+              "type": "redirect",
+              "unavailable": true
             }
           ]
         }
@@ -471,6 +444,13 @@
           "hidden": true
         },
         {
+          "name": "Discord HTML",
+          "url": "https://discord-html.s3.pmh.codes/community-html/",
+          "icon": "file-code",
+          "desc": "Sandboxed HTML files shared by the Discord community",
+          "hidden": true
+        },
+        {
           "name": "a-c S3 Bucket",
           "url": "https://a-c.s3.pmh.codes",
           "icon": "package",
@@ -500,22 +480,29 @@
           "desc": "Browser-based encrypted messaging with shareable contact profiles and optional anonymous sending"
         },
         {
-          "name": "ChatSolution",
-          "url": "https://c.pmh.codes",
-          "icon": "message-circle",
-          "desc": "Real-time text messaging through the browser devtools console"
+          "name": "KEEPY",
+          "url": "https://keepy.pmh.codes",
+          "icon": "hourglass",
+          "desc": "Create a time capsule of messages and combine participants’ keys to open it"
         },
         {
-          "name": "Keysboard",
+          "name": "ChatSolution",
+          "url": "https://c.pmh.codes/socket.io/",
+          "icon": "message-circle",
+          "desc": "Socket.IO service for real-time chat in the browser developer console",
+          "hidden": true
+        },
+        {
+          "name": "KeysBoard",
           "url": "https://keys.pmh.codes",
           "icon": "key",
           "desc": "Bulletin board system demonstrating WebAuthn passkey authentication"
         },
         {
-          "name": "Roundcube",
+          "name": "Mail",
           "url": "https://mail.pmh.codes",
           "icon": "mail",
-          "desc": "Full-featured webmail client for the @pmh.codes email domain",
+          "desc": "Webmail for @pmh.codes accounts with single sign-on",
           "private": true
         },
         {
@@ -536,7 +523,7 @@
           "name": "Code Relay",
           "url": "https://otp.pmh.codes",
           "icon": "key-round",
-          "desc": "Protected verification-code inbox for SMS and email OTPs, with Bitwarden TOTP access",
+          "desc": "Passkey-protected inbox for SMS, email, and authenticator codes",
           "private": true
         },
         {
@@ -547,10 +534,17 @@
           "private": true
         },
         {
-          "name": "Vaultwarden",
+          "name": "Cap",
+          "url": "https://cap.pmh.codes",
+          "icon": "bot",
+          "desc": "Administration dashboard for the self-hosted CAPTCHA service",
+          "private": true
+        },
+        {
+          "name": "HashiCorp Vault",
           "url": "https://vault.pmh.codes",
           "icon": "key-round",
-          "desc": "Self-hosted password manager and secrets vault (Bitwarden-compatible)",
+          "desc": "Manage application secrets, access policies, and authentication methods",
           "private": true
         }
       ]
